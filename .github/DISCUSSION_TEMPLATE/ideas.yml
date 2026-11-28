@@ -1,0 +1,22 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **EN** Ideas for existing libraries or for new ones are welcome, in English or Italian.
+
+        **IT** Sono benvenute idee per le librerie esistenti o per nuove librerie, in italiano o in inglese.
+  - type: input
+    id: library
+    attributes:
+      label: Library / Libreria
+      description: An existing library, or "new" / Una libreria esistente, oppure "nuova"
+      placeholder: "codice-fiscale"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What would you like, and what problem does it solve? / Cosa vorresti, e quale problema risolve?
+    validations:
+      required: true

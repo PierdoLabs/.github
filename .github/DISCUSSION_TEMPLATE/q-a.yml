@@ -1,0 +1,30 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **EN** Ask in English or Italian. Use invented data only: never real fiscal codes or personal data.
+
+        **IT** Chiedi in italiano o in inglese. Usa solo dati inventati: mai codici fiscali o dati personali reali.
+  - type: dropdown
+    id: library
+    attributes:
+      label: Library / Libreria
+      options:
+        - codice-fiscale
+        - codice-fiscale-names
+        - Other / Altro
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question / Domanda
+      description: What are you trying to do? Include the code you tried. / Cosa vuoi fare? Includi il codice che hai provato.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions / Versioni
+      description: Library and PHP version / Versione della libreria e di PHP
+      placeholder: "codice-fiscale 1.0.1, PHP 8.3"
