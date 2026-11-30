@@ -10,7 +10,7 @@ Open source libraries by Pierdomenico Guarnieri: small, dependency-free and thor
 
 | Library | What it does | Install |
 |---|---|---|
-| [codice-fiscale](https://github.com/PierdoLabs/codice-fiscale) | Generate, validate and decode the Italian fiscal code (*codice fiscale*), including people born abroad, with the historical register of municipalities and foreign states. PHP 7.4+. | `composer require pierdolabs/codice-fiscale` |
+| [codice-fiscale](https://github.com/PierdoLabs/codice-fiscale) | Generate, validate and decode the Italian fiscal code (*codice fiscale*), including people born abroad, with the historical register of municipalities and foreign states. PHP 7.3+. | `composer require pierdolabs/codice-fiscale` |
 | [codice-fiscale-names](https://github.com/PierdoLabs/codice-fiscale-names) | Data package: first names and surnames with their frequencies, by country and Italian province. Used by `CodiceFiscale::suggestNames()`. | `composer require pierdolabs/codice-fiscale-names` |
 
 ### Principles
