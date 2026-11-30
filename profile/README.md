@@ -16,7 +16,7 @@ Open source libraries by Pierdomenico Guarnieri: small, dependency-free and thor
 ### Principles
 
 - **No runtime dependencies.** Each library works on its own, in any framework or in plain PHP.
-- **Wide compatibility.** PHP 7.4 and later, tested on every supported version.
+- **Wide compatibility.** PHP 7.3 and later, tested on every supported version.
 - **Open data only.** Every dataset comes from sources with an open licence, with attribution. Never data from leaks or scraping.
 - **Tests first.** Every bug that gets fixed becomes a regression test.
 - **Semantic versioning.** No breaking changes without a new major version.
@@ -43,7 +43,7 @@ Librerie open source di Pierdomenico Guarnieri: piccole, senza dipendenze e ben 
 ### Principi
 
 - **Nessuna dipendenza a runtime.** Ogni libreria funziona da sola, in qualsiasi framework o in PHP puro.
-- **Ampia compatibilità.** PHP 7.4 e successivi, con test su tutte le versioni supportate.
+- **Ampia compatibilità.** PHP 7.3 e successivi, con test su tutte le versioni supportate.
 - **Solo dati aperti.** Ogni dataset viene da fonti con licenza aperta, con le attribuzioni. Mai dati da leak o da scraping.
 - **Prima i test.** Ogni bug corretto diventa un test di regressione.
 - **Versionamento semantico.** Nessuna modifica incompatibile senza una nuova versione major.
